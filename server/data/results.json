@@ -1,0 +1,5 @@
+[
+  { "subject": "DBMS", "isa1": 22, "isa2": 24, "isa3": 20, "final": 66 },
+  { "subject": "DSA", "isa1": 18, "isa2": 20, "isa3": 16, "final": 54 },
+  { "subject": "OS", "isa1": 24, "isa2": 23, "isa3": 25, "final": 72 }
+]

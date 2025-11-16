@@ -1,0 +1,5 @@
+[
+  { "id": "dbms", "code": "CS301", "title": "Database Management Systems", "faculty": "Dr. A. Rao" },
+  { "id": "dsa", "code": "CS201", "title": "Data Structures & Algorithms", "faculty": "Prof. B. Kumar" },
+  { "id": "os", "code": "CS302", "title": "Operating Systems", "faculty": "Dr. C. Sharma" }
+]

@@ -1,0 +1,8 @@
+{
+  "overall": 82,
+  "subjects": [
+    { "name": "DBMS", "percent": 88, "missed": 2 },
+    { "name": "DSA", "percent": 72, "missed": 5 },
+    { "name": "OS", "percent": 91, "missed": 1 }
+  ]
+}

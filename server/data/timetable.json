@@ -1,0 +1,5 @@
+[
+  { "day": "Mon", "period": "8:00 - 9:00", "course": "DBMS" },
+  { "day": "Mon", "period": "9:00 - 10:00", "course": "DSA" },
+  { "day": "Tue", "period": "10:00 - 11:00", "course": "OS" }
+]
